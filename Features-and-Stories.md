@@ -3,7 +3,7 @@ All stories follow: **Story Points**, **Description**, **Acceptance Criteria (G/
 
 ## Table of Contents
 
-### [1. Authentication & Profiles](#1-authentication--profiles-1)
+### [1. Authentication & Profiles (15 points)](#1-authentication--profiles-1)
 - [User Signup (3 pts)](#user-signup)
 - [User Login/Logout (2 pts)](#user-loginlogout)
 - [Edit Profile (2 pts)](#edit-profile)
@@ -11,14 +11,14 @@ All stories follow: **Story Points**, **Description**, **Acceptance Criteria (G/
 - [View Public Profile (2 pts)](#view-public-profile)
 - [Set Favorite Movies (3 pts)](#set-favorite-movies)
 
-### [2. Movie Search & Metadata](#2-movie-search--metadata-1)
+### [2. Movie Search & Metadata (13 points)](#2-movie-search--metadata-1)
 - [Search Movies (3 pts)](#search-movies)
 - [View Movie Details (2 pts)](#view-movie-details)
 - [See Similar Movies (3 pts)](#see-similar-movies)
 - [Filter Search Results (3 pts)](#filter-search-results)
 - [Sort Search Results (2 pts)](#sort-search-results)
 
-### [3. Watchlist & Watched Log](#3-watchlist--watched-log-1)
+### [3. Watchlist & Watched Log (20 points)](#3-watchlist--watched-log-1)
 - [Add to Watchlist (2 pts)](#add-to-watchlist)
 - [Remove from Watchlist (1 pt)](#remove-from-watchlist)
 - [Log Watched Movie (3 pts)](#log-watched-movie)
@@ -28,7 +28,7 @@ All stories follow: **Story Points**, **Description**, **Acceptance Criteria (G/
 - [Import Watch History (5 pts)](#import-watch-history)
 - [Mark Rewatch (1 pt)](#mark-rewatch)
 
-### [4. Reviews & Voting](#4-reviews--voting-1)
+### [4. Reviews & Voting (14 points)](#4-reviews--voting-1)
 - [Create, Edit, and Delete Reviews (3 pts)](#create-edit-and-delete-reviews)
 - [Vote on Reviews (3 pts)](#vote-on-reviews)
 - [Sort Reviews (2 pts)](#sort-reviews)
